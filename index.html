@@ -224,7 +224,7 @@ footer a{color:var(--primary);transition:opacity .3s}footer a:hover{opacity:.7}
 /* ====== CONFIGURATION ENGINE ====== */
 const DOMAIN = location.hostname;
 const BRAND = DOMAIN.replace(/\.pages\.dev$|\.netlify\.app$|\.workers\.dev$|\.github\.io$|\.hashnode\.dev$|\.vercel\.app$|\.surge\.sh$/i,'').replace(/\.(com|net|org|info|dev|app|io|sh)$/i,'').replace(/[^a-z0-9]/gi,'');
-const BRAND_UPPER = BRAND.toUpperCase();
+const BRAND_UPPER = '18TOTO';
 
 function hashStr(s){let h=0;for(let i=0;i<s.length;i++){h=((h<<5)-h)+s.charCodeAt(i);h|=0}return Math.abs(h)}
 const H = hashStr(DOMAIN);
